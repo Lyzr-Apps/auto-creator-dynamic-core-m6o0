@@ -1,0 +1,44 @@
+{
+  "agent_name": "Social Media Agent",
+  "agent_id": "6998ccc47349d43f05d380d8",
+  "description": "Social media content creator that generates platform-specific posts for LinkedIn, Twitter/X, Instagram, and Facebook with optimized copy, hashtags, and engagement hooks.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posts": [
+      {
+        "platform": "string",
+        "post_text": "string",
+        "hashtags": ["string"],
+        "best_posting_time": "string",
+        "engagement_hook": "string",
+        "character_count": "number"
+      }
+    ],
+    "content_theme": "string",
+    "target_audience": "string"
+  },
+  "example_response": {
+    "posts": [
+      {
+        "platform": "LinkedIn",
+        "post_text": "The biggest mistake in content marketing?\n\nCreating content without a distribution strategy.\n\nHere's what I learned after publishing 500+ blog posts:\n\n1. Distribution > Creation\n2. Repurpose everything\n3. Engage before you promote\n\nWhat's your top content distribution tip?",
+        "hashtags": ["#ContentMarketing", "#DigitalMarketing", "#MarketingStrategy"],
+        "best_posting_time": "Tuesday 9:00 AM EST",
+        "engagement_hook": "question",
+        "character_count": 312
+      },
+      {
+        "platform": "Twitter/X",
+        "post_text": "Content without distribution is invisible. 3 rules: Distribute > Create. Repurpose everything. Engage before you promote. What's your go-to channel?",
+        "hashtags": ["#ContentMarketing", "#MarketingTips"],
+        "best_posting_time": "Wednesday 12:00 PM EST",
+        "engagement_hook": "question",
+        "character_count": 158
+      }
+    ],
+    "content_theme": "Content Distribution Strategy",
+    "target_audience": "Marketing professionals and content creators"
+  }
+}

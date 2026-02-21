@@ -1,0 +1,36 @@
+{
+  "agent_name": "Email Campaign Agent",
+  "agent_id": "6998ccc46e8320193957708f",
+  "description": "Email marketing specialist that creates compelling email drafts including subject lines, preview text, body copy, and CTAs for marketing campaigns, newsletters, and outreach.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject_lines": ["string"],
+    "preview_text": "string",
+    "email_body": "string",
+    "primary_cta": "string",
+    "secondary_cta": "string",
+    "personalization_tokens": ["string"],
+    "suggested_send_time": "string",
+    "campaign_type": "string",
+    "estimated_open_rate": "string",
+    "spam_score_notes": "string"
+  },
+  "example_response": {
+    "subject_lines": [
+      "{{first_name}}, your content strategy needs this upgrade",
+      "The #1 content mistake costing you leads",
+      "New: AI-powered content creation for your team"
+    ],
+    "preview_text": "Discover how top marketers are automating their content pipeline...",
+    "email_body": "Hi {{first_name}},\n\nIf you're spending more than 10 hours a week creating content, there's a better way.\n\nOur latest guide reveals how leading marketing teams are using AI to cut content creation time by 60%, maintain brand voice consistency, and scale across 4+ platforms simultaneously.\n\n{{company_name}} can start seeing results in as little as one week.\n\nBest,\n{{sender_name}}",
+    "primary_cta": "Download the Free Guide",
+    "secondary_cta": "Book a 15-Minute Demo",
+    "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{sender_name}}"],
+    "suggested_send_time": "Tuesday 10:00 AM recipient's local time",
+    "campaign_type": "lead nurture",
+    "estimated_open_rate": "22-28% based on personalized subject lines",
+    "spam_score_notes": "Avoid all-caps in subject line. CTA language is clear and non-deceptive. No spam trigger words detected."
+  }
+}

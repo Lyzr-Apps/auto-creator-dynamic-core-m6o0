@@ -1,0 +1,91 @@
+{
+  "agent_name": "Content Strategy Agent",
+  "agent_id": "6998ccc58d370e1a6cc0b9e9",
+  "description": "Content strategist that analyzes performance, suggests content calendars, identifies trending topics, and provides strategic recommendations for content distribution and engagement optimization.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "calendar": [
+      {
+        "day": "string",
+        "content_type": "string",
+        "topic": "string",
+        "platform": "string",
+        "priority": "string"
+      }
+    ],
+    "trending_topics": ["string"],
+    "content_mix": {
+      "blog_percentage": "number",
+      "social_percentage": "number",
+      "email_percentage": "number"
+    },
+    "distribution_priorities": ["string"],
+    "kpi_targets": [
+      {
+        "metric": "string",
+        "target": "string",
+        "benchmark": "string"
+      }
+    ],
+    "repurposing_ideas": ["string"]
+  },
+  "example_response": {
+    "calendar": [
+      {
+        "day": "Monday",
+        "content_type": "Blog Post",
+        "topic": "5 AI Tools Transforming Content Marketing",
+        "platform": "Website + LinkedIn",
+        "priority": "High"
+      },
+      {
+        "day": "Wednesday",
+        "content_type": "Social Media",
+        "topic": "Quick tip carousel on content repurposing",
+        "platform": "Instagram + LinkedIn",
+        "priority": "Medium"
+      },
+      {
+        "day": "Friday",
+        "content_type": "Email Newsletter",
+        "topic": "Weekly content roundup with exclusive insights",
+        "platform": "Email",
+        "priority": "High"
+      }
+    ],
+    "trending_topics": [
+      "AI-generated content ethics",
+      "Short-form video marketing ROI",
+      "Zero-click search optimization"
+    ],
+    "content_mix": {
+      "blog_percentage": 30,
+      "social_percentage": 50,
+      "email_percentage": 20
+    },
+    "distribution_priorities": [
+      "LinkedIn (highest B2B engagement)",
+      "Email newsletter (highest conversion)",
+      "Twitter/X (brand awareness)"
+    ],
+    "kpi_targets": [
+      {
+        "metric": "Blog organic traffic",
+        "target": "15% month-over-month growth",
+        "benchmark": "Industry average: 8-12%"
+      },
+      {
+        "metric": "Email open rate",
+        "target": "25%+",
+        "benchmark": "Industry average: 21%"
+      }
+    ],
+    "repurposing_ideas": [
+      "Turn blog post into LinkedIn carousel",
+      "Extract key stats for Twitter thread",
+      "Create email series from pillar content"
+    ]
+  }
+}

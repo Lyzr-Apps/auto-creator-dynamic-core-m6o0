@@ -1,0 +1,33 @@
+{
+  "agent_name": "Image Generator Agent",
+  "agent_id": "6998ccc45cb5d92ee525ebed",
+  "description": "AI visual content creator that generates marketing visuals, social media graphics, blog featured images, and brand assets using DALL-E 3 based on content context and style preferences.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  },
+  "image_output_config": {
+    "model": "dall-e-3"
+  },
+  "response_schema": {
+    "image_prompt": "string",
+    "style": "string",
+    "dimensions": "string",
+    "usage_suggestion": "string",
+    "alt_text": "string"
+  },
+  "example_response": {
+    "image_prompt": "A modern, minimalist marketing banner featuring abstract geometric shapes in blue and teal gradients, with clean typography space on the right side, professional corporate style, high contrast, 16:9 aspect ratio",
+    "style": "modern minimalist",
+    "dimensions": "1920x1080",
+    "usage_suggestion": "Blog featured image or LinkedIn post banner",
+    "alt_text": "Modern minimalist marketing banner with blue and teal geometric shapes"
+  }
+}

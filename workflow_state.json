@@ -1,0 +1,97 @@
+{
+  "app_name": "ContentForge",
+  "description": "AI-Powered Content Creation & Distribution Hub",
+  "agents": [
+    {
+      "agent_id": "6998ccc4344803d1bba8955c",
+      "name": "Content Writer Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "provider_id": "openai",
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/content_writer_agent_response.json"
+    },
+    {
+      "agent_id": "6998ccc47349d43f05d380d8",
+      "name": "Social Media Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "provider_id": "openai",
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/social_media_agent_response.json"
+    },
+    {
+      "agent_id": "6998ccc46e8320193957708f",
+      "name": "Email Campaign Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "provider_id": "openai",
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/email_campaign_agent_response.json"
+    },
+    {
+      "agent_id": "6998ccc45cb5d92ee525ebed",
+      "name": "Image Generator Agent",
+      "type": "image",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "provider_id": "openai",
+      "has_image_output": true,
+      "image_output_config": {
+        "model": "dall-e-3"
+      },
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/image_generator_agent_response.json"
+    },
+    {
+      "agent_id": "6998ccc58d370e1a6cc0b9e9",
+      "name": "Content Strategy Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "provider_id": "openai",
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/content_strategy_agent_response.json"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Content Request", "nodeCategory": "input"},
+      {"id": "content_writer_agent", "type": "Agent", "label": "Content Writer Agent", "nodeCategory": "agent"},
+      {"id": "social_media_agent", "type": "Agent", "label": "Social Media Agent", "nodeCategory": "agent"},
+      {"id": "email_campaign_agent", "type": "Agent", "label": "Email Campaign Agent", "nodeCategory": "agent"},
+      {"id": "image_generator_agent", "type": "Agent", "label": "Image Generator Agent", "nodeCategory": "agent"},
+      {"id": "content_strategy_agent", "type": "Agent", "label": "Content Strategy Agent", "nodeCategory": "agent"},
+      {"id": "output_node", "type": "Output", "label": "Generated Content Output", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "content_writer_agent"},
+      {"source": "input_node", "target": "social_media_agent"},
+      {"source": "input_node", "target": "email_campaign_agent"},
+      {"source": "input_node", "target": "image_generator_agent"},
+      {"source": "input_node", "target": "content_strategy_agent"},
+      {"source": "content_writer_agent", "target": "output_node"},
+      {"source": "social_media_agent", "target": "output_node"},
+      {"source": "email_campaign_agent", "target": "output_node"},
+      {"source": "image_generator_agent", "target": "output_node"},
+      {"source": "content_strategy_agent", "target": "output_node"}
+    ]
+  }
+}

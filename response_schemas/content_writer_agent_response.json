@@ -1,0 +1,42 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "6998ccc4344803d1bba8955c",
+  "description": "SEO-optimized content writer that generates high-quality blog posts, articles, and long-form content with keyword optimization, structured formatting, and compelling CTAs.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "meta_description": "string",
+    "sections": [
+      {
+        "heading": "string",
+        "content": "string"
+      }
+    ],
+    "keywords_used": ["string"],
+    "cta": "string",
+    "suggested_links": ["string"],
+    "word_count": "number",
+    "seo_score": "string"
+  },
+  "example_response": {
+    "title": "10 Proven SEO Strategies to Boost Your Organic Traffic in 2026",
+    "meta_description": "Discover 10 actionable SEO strategies that drive organic traffic growth. Learn keyword optimization, content structuring, and link building techniques.",
+    "sections": [
+      {
+        "heading": "Introduction: Why SEO Still Matters",
+        "content": "In 2026, organic search remains the highest-converting traffic channel..."
+      },
+      {
+        "heading": "Strategy 1: Semantic Keyword Clustering",
+        "content": "Group related keywords into clusters to build topical authority..."
+      }
+    ],
+    "keywords_used": ["SEO strategies", "organic traffic", "keyword optimization"],
+    "cta": "Download our free SEO audit checklist to identify quick wins for your website today.",
+    "suggested_links": ["Link to keyword research tools comparison", "Link to Google Search Console guide"],
+    "word_count": 1500,
+    "seo_score": "85/100 - Strong keyword density, good heading structure"
+  }
+}
